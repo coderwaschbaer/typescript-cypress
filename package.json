@@ -24,6 +24,6 @@
   },
   "homepage": "https://github.com/rubendmatos1985/typescript-cypress#readme",
   "dependencies": {
-    "rimraf": "^3.0.1"
+    "rimraf": "^6.1.3"
   }
 }
